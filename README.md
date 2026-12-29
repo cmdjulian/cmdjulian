@@ -14,8 +14,8 @@ Here are some ideas to get you started:
 -->
 
 <p float="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=cmdjulian&count_private=true&include_all_commits=true&theme=react&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cmdjulian&layout=compact&show_icons=true&theme=react" /> 
+  <img src="https://raw.githubusercontent.com/cmdjulian/cmdjulian/output/github-stats.svg" />
+  <img src="https://raw.githubusercontent.com/cmdjulian/cmdjulian/output/github-top-langs.svg" /> 
 </p>
 
 <!--🐍📈SNAKEGRAPH / 🌐WEBSITE: https://github.com/Platane/snk -->
